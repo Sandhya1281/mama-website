@@ -268,12 +268,15 @@ async function main() {
 
     await runCheck(report, "mobile menu, Escape close, and internal route navigation", async () => {
       const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
-      await page.goto(`${baseURL}/services`, { waitUntil: "domcontentloaded" });
+      await page.goto(`${baseURL}/`, { waitUntil: "domcontentloaded" });
       const toggle = page.locator(".mobile-toggle");
       await toggle.click();
       assert.equal(await toggle.getAttribute("aria-expanded"), "true");
-      assert.equal(await page.locator(".mobile-nav").isVisible(), true);
-      await page.locator(".mobile-nav a[href='/services/builders']").click();
+      const mobileNav = page.locator(".mobile-nav");
+      assert.equal(await mobileNav.isVisible(), true);
+      const navBounds = await mobileNav.boundingBox();
+      assert.ok(navBounds && navBounds.height >= 700, "Home mobile navigation should cover the viewport below the header.");
+      await mobileNav.locator("a[href='/services/builders']").click();
       await page.waitForURL("**/services/builders");
       assert.equal(new URL(page.url()).pathname, "/services/builders");
       await page.locator(".mobile-toggle").click();

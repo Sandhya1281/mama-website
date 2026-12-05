@@ -536,6 +536,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -.025e
 
 @media (max-width: 760px) {
   .is-home .site-header { position: fixed; }
+  .is-home.nav-open .site-header { backdrop-filter: none; }
   .is-home .markets-list article:hover { padding-left: 8px; }
   .is-home .markets-list article:hover h3 { transform: translateX(6px); }
 }
