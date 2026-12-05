@@ -1,0 +1,385 @@
+{
+  "startedAt": "2026-11-26T16:29:27.533Z",
+  "baseURL": "http://127.0.0.1:4179",
+  "inventorySource": "documentation/implementation-checklist.md",
+  "completedRoutes": [
+    {
+      "route": "/",
+      "page": "Home",
+      "status": "Complete"
+    },
+    {
+      "route": "/services",
+      "page": "Services",
+      "status": "Complete"
+    },
+    {
+      "route": "/services/land-aggregators",
+      "page": "Land Aggregators",
+      "status": "Complete"
+    },
+    {
+      "route": "/services/builders",
+      "page": "Builders & Developers",
+      "status": "Complete"
+    },
+    {
+      "route": "/about",
+      "page": "About Us",
+      "status": "Complete"
+    },
+    {
+      "route": "/about/how-we-work",
+      "page": "How We Work",
+      "status": "Complete"
+    },
+    {
+      "route": "/contact",
+      "page": "Contact and inquiry form",
+      "status": "Complete"
+    }
+  ],
+  "notStartedRoutes": [],
+  "allDocumentedRoutes": [
+    "/",
+    "/services",
+    "/services/land-aggregators",
+    "/services/builders",
+    "/about",
+    "/about/how-we-work",
+    "/contact"
+  ],
+  "viewports": [
+    {
+      "name": "desktop-1440x900",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile-390x844",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "results": [
+    {
+      "name": "route inspection / desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "Tharwa Infra — Land Aggregators & Real Estate Consolidation",
+      "h1": "The Art of\nLand Value.",
+      "documentWidth": 1440,
+      "imagesChecked": 4,
+      "pendingTargets": [],
+      "consoleWarnings": [
+        {
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "location": {
+            "url": "http://127.0.0.1:4179/favicon.ico",
+            "line": 0,
+            "column": 0,
+            "lineNumber": 0,
+            "columnNumber": 0
+          }
+        }
+      ],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection / mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "Tharwa Infra — Land Aggregators & Real Estate Consolidation",
+      "h1": "The Art of\nLand Value.",
+      "documentWidth": 390,
+      "imagesChecked": 4,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "Services — Tharwa Infra | Land Aggregation & Builder Collaboration",
+      "h1": "Specialist real estate services,\ncrafted end-to-end.",
+      "documentWidth": 1440,
+      "imagesChecked": 4,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "Services — Tharwa Infra | Land Aggregation & Builder Collaboration",
+      "h1": "Specialist real estate services,\ncrafted end-to-end.",
+      "documentWidth": 390,
+      "imagesChecked": 4,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services/land-aggregators desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-land-aggregators-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "Land Aggregators — Tharwa Infra | Consolidating Fragmented Parcels",
+      "h1": "Land\nAggregators.",
+      "documentWidth": 1440,
+      "imagesChecked": 3,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services/land-aggregators mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-land-aggregators-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "Land Aggregators — Tharwa Infra | Consolidating Fragmented Parcels",
+      "h1": "Land\nAggregators.",
+      "documentWidth": 390,
+      "imagesChecked": 3,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services/builders desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-builders-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "Builders & Developers — Tharwa Infra | Land, Partnerships, Advisory",
+      "h1": "Builders &\nDevelopers.",
+      "documentWidth": 1440,
+      "imagesChecked": 3,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /services/builders mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/services-builders-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "Builders & Developers — Tharwa Infra | Land, Partnerships, Advisory",
+      "h1": "Builders &\nDevelopers.",
+      "documentWidth": 390,
+      "imagesChecked": 3,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /about desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/about-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "About Us — Tharwa Infra | 20+ Years in Real Estate",
+      "h1": "A company with Industry leaders in tech, real estate,\nmergers & acquisition.",
+      "documentWidth": 1440,
+      "imagesChecked": 6,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /about mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/about-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "About Us — Tharwa Infra | 20+ Years in Real Estate",
+      "h1": "A company with Industry leaders in tech, real estate,\nmergers & acquisition.",
+      "documentWidth": 390,
+      "imagesChecked": 6,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /about/how-we-work desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/about-how-we-work-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "How We Work — Tharwa Infra | Our Process, End to End",
+      "h1": "A process that stays with you —\nstart to finish.",
+      "documentWidth": 1440,
+      "imagesChecked": 2,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /about/how-we-work mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/about-how-we-work-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "How We Work — Tharwa Infra | Our Process, End to End",
+      "h1": "A process that stays with you —\nstart to finish.",
+      "documentWidth": 390,
+      "imagesChecked": 2,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /contact desktop-1440x900",
+      "status": "passed",
+      "screenshot": "tests/screenshots/contact-desktop-1440x900.png",
+      "httpStatus": 200,
+      "title": "Contact — Tharwa Infra | Bengaluru Real Estate Consultants",
+      "h1": "Let's start with a\nconversation.",
+      "documentWidth": 1440,
+      "imagesChecked": 2,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "route inspection /contact mobile-390x844",
+      "status": "passed",
+      "screenshot": "tests/screenshots/contact-mobile-390x844.png",
+      "httpStatus": 200,
+      "title": "Contact — Tharwa Infra | Bengaluru Real Estate Consultants",
+      "h1": "Let's start with a\nconversation.",
+      "documentWidth": 390,
+      "imagesChecked": 2,
+      "pendingTargets": [],
+      "consoleWarnings": [],
+      "javascriptErrors": [],
+      "issues": []
+    },
+    {
+      "name": "desktop Services dropdown and route links",
+      "status": "passed",
+      "navigated": [
+        "/services",
+        "/services/land-aggregators",
+        "/services/builders"
+      ]
+    },
+    {
+      "name": "mobile menu, Escape close, and internal route navigation",
+      "status": "passed",
+      "opened": true,
+      "routeNavigation": "/services/builders",
+      "escapeClosed": true
+    },
+    {
+      "name": "page buttons and scroll controls",
+      "status": "passed",
+      "routes": [
+        {
+          "route": "/",
+          "ctas": [
+            {
+              "label": "START A CONVERSATION\n↗",
+              "href": "/contact"
+            },
+            {
+              "label": "OUR SERVICES\n↗",
+              "href": "/services"
+            },
+            {
+              "label": "INQUIRE PRIVATELY\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/services",
+          "ctas": [
+            {
+              "label": "CONTACT US\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/services/land-aggregators",
+          "ctas": [
+            {
+              "label": "TALK TO OUR TEAM\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/services/builders",
+          "ctas": [
+            {
+              "label": "PARTNER WITH US\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/about",
+          "ctas": [
+            {
+              "label": "LEARN HOW WE WORK\n↗",
+              "href": "/about/how-we-work"
+            },
+            {
+              "label": "GET IN TOUCH\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/about/how-we-work",
+          "ctas": [
+            {
+              "label": "START WITH CONSULTATION\n↗",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "ctas": [
+            {
+              "label": "OPEN IN GOOGLE MAPS →",
+              "href": "https://maps.google.com/?q=Banashankari,Bengaluru"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "contact form required-field validation",
+      "status": "passed",
+      "emptyFormRejected": true,
+      "submitted": false
+    }
+  ],
+  "skipped": [],
+  "knownGaps": [],
+  "finishedAt": "2026-11-26T16:30:17.597Z",
+  "summary": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "screenshots": 14
+  }
+}
