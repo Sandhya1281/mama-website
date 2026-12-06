@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-26T16:29:27.533Z",
+  "startedAt": "2026-12-06T09:32:40.915Z",
   "baseURL": "http://127.0.0.1:4179",
   "inventorySource": "documentation/implementation-checklist.md",
   "completedRoutes": [
@@ -67,7 +67,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "Tharwa Infra — Land Aggregators & Real Estate Consolidation",
+      "title": "Maheetan Properties — Land Aggregators & Real Estate Consolidation",
       "h1": "The Art of\nLand Value.",
       "documentWidth": 1440,
       "imagesChecked": 4,
@@ -92,7 +92,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "Tharwa Infra — Land Aggregators & Real Estate Consolidation",
+      "title": "Maheetan Properties — Land Aggregators & Real Estate Consolidation",
       "h1": "The Art of\nLand Value.",
       "documentWidth": 390,
       "imagesChecked": 4,
@@ -106,7 +106,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "Services — Tharwa Infra | Land Aggregation & Builder Collaboration",
+      "title": "Services — Maheetan Properties | Land Aggregation & Builder Collaboration",
       "h1": "Specialist real estate services,\ncrafted end-to-end.",
       "documentWidth": 1440,
       "imagesChecked": 4,
@@ -120,7 +120,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "Services — Tharwa Infra | Land Aggregation & Builder Collaboration",
+      "title": "Services — Maheetan Properties | Land Aggregation & Builder Collaboration",
       "h1": "Specialist real estate services,\ncrafted end-to-end.",
       "documentWidth": 390,
       "imagesChecked": 4,
@@ -134,7 +134,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-land-aggregators-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "Land Aggregators — Tharwa Infra | Consolidating Fragmented Parcels",
+      "title": "Land Aggregators — Maheetan Properties | Consolidating Fragmented Parcels",
       "h1": "Land\nAggregators.",
       "documentWidth": 1440,
       "imagesChecked": 3,
@@ -148,7 +148,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-land-aggregators-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "Land Aggregators — Tharwa Infra | Consolidating Fragmented Parcels",
+      "title": "Land Aggregators — Maheetan Properties | Consolidating Fragmented Parcels",
       "h1": "Land\nAggregators.",
       "documentWidth": 390,
       "imagesChecked": 3,
@@ -162,7 +162,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-builders-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "Builders & Developers — Tharwa Infra | Land, Partnerships, Advisory",
+      "title": "Builders & Developers — Maheetan Properties | Land, Partnerships, Advisory",
       "h1": "Builders &\nDevelopers.",
       "documentWidth": 1440,
       "imagesChecked": 3,
@@ -176,7 +176,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/services-builders-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "Builders & Developers — Tharwa Infra | Land, Partnerships, Advisory",
+      "title": "Builders & Developers — Maheetan Properties | Land, Partnerships, Advisory",
       "h1": "Builders &\nDevelopers.",
       "documentWidth": 390,
       "imagesChecked": 3,
@@ -190,10 +190,10 @@
       "status": "passed",
       "screenshot": "tests/screenshots/about-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "About Us — Tharwa Infra | 20+ Years in Real Estate",
+      "title": "About Us — Maheetan Properties | 20+ Years in Real Estate",
       "h1": "A company with Industry leaders in tech, real estate,\nmergers & acquisition.",
       "documentWidth": 1440,
-      "imagesChecked": 6,
+      "imagesChecked": 5,
       "pendingTargets": [],
       "consoleWarnings": [],
       "javascriptErrors": [],
@@ -204,10 +204,10 @@
       "status": "passed",
       "screenshot": "tests/screenshots/about-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "About Us — Tharwa Infra | 20+ Years in Real Estate",
+      "title": "About Us — Maheetan Properties | 20+ Years in Real Estate",
       "h1": "A company with Industry leaders in tech, real estate,\nmergers & acquisition.",
       "documentWidth": 390,
-      "imagesChecked": 6,
+      "imagesChecked": 5,
       "pendingTargets": [],
       "consoleWarnings": [],
       "javascriptErrors": [],
@@ -218,8 +218,8 @@
       "status": "passed",
       "screenshot": "tests/screenshots/about-how-we-work-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "How We Work — Tharwa Infra | Our Process, End to End",
-      "h1": "A process that stays with you —\nstart to finish.",
+      "title": "How We Work — Maheetan Properties | Our Process, End to End",
+      "h1": "A process that stays with you\n— start to finish.",
       "documentWidth": 1440,
       "imagesChecked": 2,
       "pendingTargets": [],
@@ -232,8 +232,8 @@
       "status": "passed",
       "screenshot": "tests/screenshots/about-how-we-work-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "How We Work — Tharwa Infra | Our Process, End to End",
-      "h1": "A process that stays with you —\nstart to finish.",
+      "title": "How We Work — Maheetan Properties | Our Process, End to End",
+      "h1": "A process that stays with you\n— start to finish.",
       "documentWidth": 390,
       "imagesChecked": 2,
       "pendingTargets": [],
@@ -246,7 +246,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/contact-desktop-1440x900.png",
       "httpStatus": 200,
-      "title": "Contact — Tharwa Infra | Bengaluru Real Estate Consultants",
+      "title": "Contact — Maheetan Properties | Bengaluru Real Estate Consultants",
       "h1": "Let's start with a\nconversation.",
       "documentWidth": 1440,
       "imagesChecked": 2,
@@ -260,7 +260,7 @@
       "status": "passed",
       "screenshot": "tests/screenshots/contact-mobile-390x844.png",
       "httpStatus": 200,
-      "title": "Contact — Tharwa Infra | Bengaluru Real Estate Consultants",
+      "title": "Contact — Maheetan Properties | Bengaluru Real Estate Consultants",
       "h1": "Let's start with a\nconversation.",
       "documentWidth": 390,
       "imagesChecked": 2,
@@ -294,15 +294,18 @@
           "ctas": [
             {
               "label": "START A CONVERSATION\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             },
             {
               "label": "OUR SERVICES\n↗",
-              "href": "/services"
+              "href": "/services",
+              "type": "link"
             },
             {
               "label": "INQUIRE PRIVATELY\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -311,7 +314,8 @@
           "ctas": [
             {
               "label": "CONTACT US\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -320,7 +324,8 @@
           "ctas": [
             {
               "label": "TALK TO OUR TEAM\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -329,7 +334,8 @@
           "ctas": [
             {
               "label": "PARTNER WITH US\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -338,11 +344,13 @@
           "ctas": [
             {
               "label": "LEARN HOW WE WORK\n↗",
-              "href": "/about/how-we-work"
+              "href": "/about/how-we-work",
+              "type": "link"
             },
             {
               "label": "GET IN TOUCH\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -351,7 +359,8 @@
           "ctas": [
             {
               "label": "START WITH CONSULTATION\n↗",
-              "href": "/contact"
+              "href": "/contact",
+              "type": "link"
             }
           ]
         },
@@ -359,8 +368,9 @@
           "route": "/contact",
           "ctas": [
             {
-              "label": "OPEN IN GOOGLE MAPS →",
-              "href": "https://maps.google.com/?q=Banashankari,Bengaluru"
+              "label": "SEND MESSAGE\n↗",
+              "href": null,
+              "type": "button"
             }
           ]
         }
@@ -375,7 +385,7 @@
   ],
   "skipped": [],
   "knownGaps": [],
-  "finishedAt": "2026-11-26T16:30:17.597Z",
+  "finishedAt": "2026-12-06T09:33:27.976Z",
   "summary": {
     "passed": 18,
     "failed": 0,

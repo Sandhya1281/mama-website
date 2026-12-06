@@ -151,7 +151,7 @@ async function visitAndInspect(browser, route, viewport, report) {
   const issues = [];
   if (!response || response.status() >= 400) issues.push(`Navigation returned HTTP ${response?.status() ?? "no response"}.`);
     if (pageInfo.path !== route) issues.push(`Expected route ${route}, rendered ${pageInfo.path}.`);
-  if (!pageInfo.title || pageInfo.title === "Tharwa Infra") issues.push("Route title is missing or fell back to the base title.");
+  if (!pageInfo.title || pageInfo.title === "Maheetan Properties") issues.push("Route title is missing or fell back to the base title.");
   if (!pageInfo.h1 || pageInfo.h1.includes("outside the current implementation scope")) issues.push("Expected page heading is missing; this route rendered the out-of-batch fallback.");
   if (pageInfo.documentWidth > viewport.width) issues.push(`Horizontal overflow: document width ${pageInfo.documentWidth}px exceeds viewport ${viewport.width}px.`);
   if (route === "/" && pageInfo.homeStructure) {
@@ -296,9 +296,15 @@ async function main() {
         assert.equal(await cue.count(), 1, `${route.route} should include its scroll cue.`);
         await cue.click();
         assert.equal(new URL(page.url()).hash, "#page-content", `${route.route} scroll cue should target page content.`);
-        const ctas = await page.locator("main a.button").evaluateAll((links) => links.map((link) => ({ label: link.innerText.trim(), href: link.getAttribute("href") })));
+        const ctas = await page.locator("main a.button, main button.button").evaluateAll((links) => links.map((link) => ({
+          label: link.innerText.trim(),
+          href: link.getAttribute("href"),
+          type: link.tagName === "BUTTON" ? "button" : "link",
+        })));
         assert.ok(ctas.length > 0, `${route.route} should include its page CTA.`);
-        for (const cta of ctas) assert.ok(cta.href && !cta.href.startsWith("javascript:"), `${route.route} CTA has an invalid destination.`);
+        for (const cta of ctas) {
+          if (cta.type === "link") assert.ok(cta.href && !cta.href.startsWith("javascript:"), `${route.route} CTA has an invalid destination.`);
+        }
         outcomes.push({ route: route.route, ctas });
         await page.close();
       }
